@@ -1,0 +1,11 @@
+Este paquete fue limpiado para evitar errores de dependencias por plataforma.
+
+Pasos en Windows:
+1. Abrir terminal en esta carpeta
+2. Ejecutar: npm install
+3. Ejecutar: npm run dev
+
+Notas:
+- Este ZIP ya no incluye node_modules
+- También se eliminó package-lock.json para que npm resuelva las dependencias correctas para Windows
+- Si quieres solo probar la versión compilada, puedes servir la carpeta dist con cualquier servidor estático
